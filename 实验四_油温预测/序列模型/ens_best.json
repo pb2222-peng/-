@@ -1,0 +1,26 @@
+{
+ "paths": [
+  "D:\\彭博\\学习\\数据分析方法\\第四次作业\\work\\nm\\ck\\m128_s1.pt",
+  "D:\\彭博\\学习\\数据分析方法\\第四次作业\\work\\nm\\ck\\m128_s1_full.pt",
+  "D:\\彭博\\学习\\数据分析方法\\第四次作业\\work\\nm\\ck\\m160_s0.pt",
+  "D:\\彭博\\学习\\数据分析方法\\第四次作业\\work\\nm\\ck\\m160_s0_full.pt",
+  "D:\\彭博\\学习\\数据分析方法\\第四次作业\\work\\nm\\ck\\e_ewma.pt",
+  "D:\\彭博\\学习\\数据分析方法\\第四次作业\\work\\nm\\ck\\e_ewma_full.pt",
+  "D:\\彭博\\学习\\数据分析方法\\第四次作业\\work\\nm\\ck\\s160_s0.pt",
+  "D:\\彭博\\学习\\数据分析方法\\第四次作业\\work\\nm\\ck\\f64_s2.pt",
+  "D:\\彭博\\学习\\数据分析方法\\第四次作业\\work\\nm\\ck\\sh64_s2.pt"
+ ],
+ "weights": [
+  0.175,
+  0.175,
+  0.1,
+  0.1,
+  0.075,
+  0.075,
+  0.15,
+  0.1,
+  0.05
+ ],
+ "val_mae": 0.6353,
+ "note": "V11: EWMA-input shared GRU ensemble; top weights split to full-data finetuned models"
+}
