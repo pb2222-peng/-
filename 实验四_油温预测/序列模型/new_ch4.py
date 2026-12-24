@@ -105,7 +105,7 @@ def ch4(doc):
                 '足够准确的隐状态，而未来 96 小时的输入全部已知，后续误差主要由每小时的过程扰动决定。')
     B.figure(doc, os.path.join(HW4, 'fig4_example.png'), '图 4-3  三个验证样本的真实油温与集成模型预测油温', 14.5)
     B.figure(doc, os.path.join(HW4, 'fig4_resid.png'), '图 4-4  最终集成模型的残差分布与单模型/集成对比', 13.5)
-    B.para(doc, '运行环境与随机性：Python 3.11.5、numpy 1.26.4、scikit-learn 1.9.0、PyTorch 2.15.0（CPU），'
+    B.para(doc, '运行环境与随机性：Python 3.11.5、numpy 2.4.6、pandas 3.0.2、scikit-learn 1.9.0、PyTorch 2.15.0（CPU），'
                 '训练/验证划分为固定随机种子 0；所有标准化与统计量只使用训练集；所有模型训练与集成权重选择可复现（脚本固定随机种子）。')
 
     B.h2(doc, '4.4  算法各版本改进方法与效果')
